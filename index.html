@@ -4,84 +4,152 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="https://cdn.discordapp.com/avatars/1156721390720925828/c9d975cd40dd362da1a3f0c58e9e7667.webp?size=512" type="image/webp">
-  <title>LAG - About Me</title>
+  <title>lag</title>
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
 </head>
 <body>
   <div id="overlay">
     <div class="overlay-content">
-      <div class="glitch-text">LAG</div>
-      <p>Click anywhere to continue...</p>
+      <div class="lag-mark">
+        <span style="--i:0">L</span><span style="--i:1">A</span><span style="--i:2">G</span>
+      </div>
+      <p class="overlay-prompt">click anywhere<span class="caret">&nbsp;</span></p>
     </div>
   </div>
 
   <video autoplay muted loop id="background-video">
     <source src="https://files.facepunch.com/paddy/20210324/rust_site2021_hero_v002.mp4" type="video/mp4">
-    Your browser does not support the video tag.
   </video>
+  <div id="video-veil"></div>
 
-  <div class="container">
-    <div class="about-me-box">
-      <div class="header-section">
-        <h1 class="main-title">About Me</h1>
-        <div class="lag-container">
-          <span>L</span>
-          <span>A</span>
-          <span>G</span>
+  <main class="page">
+
+    <section class="hero">
+      <div class="hero-meta">@lag225 &nbsp; · &nbsp; uk &nbsp; · &nbsp; nocturnal</div>
+
+      <h1 class="lag-mark big typer" id="typer" aria-label="L.A.G.">
+        <span class="typed"></span><span class="type-caret" aria-hidden="true"></span>
+      </h1>
+
+      <div class="nameplate" title="Discord">
+        <video autoplay loop muted playsinline class="nameplate-bg">
+          <source src="https://cdn.discordapp.com/assets/collectibles/nameplates/always_watching/1516560337070198894/asset.webm" type="video/webm">
+        </video>
+        <div class="nameplate-front">
+          <div class="nameplate-avatar">
+            <img src="https://cdn.discordapp.com/avatars/1156721390720925828/7a8da9662528f243ae6bbc626c190eff.png?size=1024" alt="lag">
+          </div>
+          <div class="nameplate-details">
+            <div class="nameplate-row">
+              <span class="nameplate-name">l.a.g.</span>
+              <span class="nameplate-clan" title="Together C &amp; C++">
+                <img src="https://cdn.discordapp.com/clan-badges/331718482485837825/83f1d16eac1fd582e35136687cfba6ae.png" alt="">
+                <span>C++</span>
+              </span>
+            </div>
+            <span class="nameplate-username">@lag_pll</span>
+          </div>
         </div>
       </div>
-      
-      <div class="content-section">
-        <p class="description">Welcome to my page! I'm from the UK, I'm always bored, and I like to overcomplicate stuff. Here are some of my social profiles:</p>
-        
-        <div class="social-links">
-          <a href="https://github.com/lag225" target="_blank" rel="noopener noreferrer" class="social-button github">
-            <div class="social-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-                <path fill="none" d="M0 0h24v24H0z"></path>
-                <path d="M7.99992 1.33331C7.12444 1.33331 6.25753 1.50575 5.4487 1.84078C4.63986 2.17581 3.90493 2.66688 3.28587 3.28593C2.03563 4.53618 1.33325 6.23187 1.33325 7.99998C1.33325 10.9466 3.24659 13.4466 5.89325 14.3333C6.22659 14.3866 6.33325 14.18 6.33325 14C6.33325 13.8466 6.33325 13.4266 6.33325 12.8733C4.48659 13.2733 4.09325 11.98 4.09325 11.98C3.78659 11.2066 3.35325 11 3.35325 11C2.74659 10.5866 3.39992 10.6 3.39992 10.6C4.06659 10.6466 4.41992 11.2866 4.41992 11.2866C4.99992 12.3 5.97992 12 6.35992 11.84C6.41992 11.4066 6.59325 11.1133 6.77992 10.9466C5.29992 10.78 3.74659 10.2066 3.74659 7.66665C3.74659 6.92665 3.99992 6.33331 4.43325 5.85998C4.36659 5.69331 4.13325 4.99998 4.49992 4.09998C4.49992 4.09998 5.05992 3.91998 6.33325 4.77998C6.85992 4.63331 7.43325 4.55998 7.99992 4.55998C8.56659 4.55998 9.13992 4.63331 9.66659 4.77998C10.9399 3.91998 11.4999 4.09998 11.4999 4.09998C11.8666 4.99998 11.6333 5.69331 11.5666 5.85998C11.9999 6.33331 12.2533 6.92665 12.2533 7.66665C12.2533 10.2133 10.6933 10.7733 9.20659 10.94C9.44659 11.1466 9.66659 11.5533 9.66659 12.1733C9.66659 13.0666 9.66659 13.7866 9.66659 14C9.66659 14.18 9.77325 14.3933 10.1133 14.3333C12.7599 13.44 14.6666 10.9466 14.6666 7.99998C14.6666 7.1245 14.4941 6.25759 14.1591 5.44876C13.8241 4.63992 13.333 3.90499 12.714 3.28593C12.0949 2.66688 11.36 2.17581 10.5511 1.84078C9.7423 1.50575 8.8754 1.33331 7.99992 1.33331V1.33331Z" fill="currentColor"></path>
-              </svg>
-            </div>
-            <span>GitHub</span>
-          </a>
 
-          <a href="https://discordlookup.com/user/1156721390720925828" target="_blank" rel="noopener noreferrer" class="social-button discord">
-            <div class="social-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-                <path fill="none" d="M0 0h24v24H0z"></path>
-                <path fill="currentColor" d="M13.545 2.907a13.227 13.227 0 0 0-3.257-1.011.05.05 0 0 0-.052.025c-.141.25-.297.577-.406.833a12.19 12.19 0 0 0-3.658 0 8.258 8.258 0 0 0-.412-.833.051.051 0 0 0-.052-.025c-1.125.194-2.22.534-3.257 1.011a.041.041 0 0 0-.021.018C.356 6.024-.213 9.047.066 12.032c.001.014.01.028.021.037a13.276 13.276 0 0 0 3.995 2.02.05.05 0 0 0 .056-.019c.308-.42.582-.863.818-1.329a.05.05 0 0 0-.01-.059.051.051 0 0 0-.018-.011 8.875 8.875 0 0 1-1.248-.595.05.05 0 0 1-.02-.066.051.051 0 0 1 .015-.019c.084-.063.168-.129.248-.195a.05.05 0 0 1 .051-.007c2.619 1.196 5.454 1.196 8.041 0a.052.052 0 0 1 .053.007c.08.066.164.132.248.195a.051.051 0 0 1-.004.085 8.254 8.254 0 0 1-1.249.594.05.05 0 0 0-.03.03.052.052 0 0 0 .003.041c.24.465.515.909.817 1.329a.05.05 0 0 0 .056.019 13.235 13.235 0 0 0 4.001-2.02.049.049 0 0 0 .021-.037c.334-3.451-.559-6.449-2.366-9.106a.034.034 0 0 0-.02-.019Zm-8.198 7.307c-.789 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.45.73 1.438 1.613 0 .888-.637 1.612-1.438 1.612Zm5.316 0c-.788 0-1.438-.724-1.438-1.612 0-.889.637-1.613 1.438-1.613.807 0 1.451.73 1.438 1.613 0 .888-.631 1.612-1.438 1.612Z"></path>
-              </svg>
-            </div>
-            <span>Discord</span>
-          </a>
+      <p class="tagline">
+        i overcomplicate things. that's more or less the whole personality.
+      </p>
+    </section>
 
-          <a href="https://steamcommunity.com/profiles/76561198869849188" target="_blank" rel="noopener noreferrer" class="social-button steam">
-            <div class="social-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-                <path fill="currentColor" d="M 31.9463 1 C 15.6331 1 2.2692 13.6936 1 29.8237 L 17.644 36.7682 C 19.0539 35.794 20.7587 35.2264 22.5909 35.2264 C 22.7563 35.2264 22.9194 35.231 23.0803 35.2399 L 30.4828 24.412 L 30.4828 24.2601 C 30.4828 17.7446 35.7359 12.4423 42.1933 12.4423 C 48.6507 12.4423 53.9038 17.7446 53.9038 24.2601 C 53.9038 30.7756 48.6507 36.08 42.1933 36.08 C 42.104 36.08 42.0168 36.0778 41.9275 36.0755 L 31.3699 43.6747 C 31.3766 43.8155 31.3811 43.9562 31.3811 44.0947 C 31.3811 48.9881 27.4374 52.9675 22.5909 52.9675 C 18.3367 52.9675 14.7773 49.902 13.9729 45.8443 L 2.068 40.8772 C 5.7548 54.0311 17.7312 63.6748 31.9463 63.6748 C 49.0976 63.6748 63 49.6428 63 32.3374 C 63 15.0297 49.0976 1 31.9463 1 Z"></path>
-              </svg>
-            </div>
-            <span>Steam</span>
-          </a>
+    <hr class="rule">
+
+    <section class="prose">
+      <p>
+        somewhere in the uk, mostly awake at the wrong hours. i write <em>rust in c++</em>, spend more time in disassemblers than i'd like to admit, and occasionally poke around ring 0 for reasons that don't hold up in daylight. if it looks difficult i'll probably try it. if it segfaults, we call that a feature.
+      </p>
+    </section>
+
+    <hr class="rule">
+
+    <section class="block">
+      <div class="section-label"><span>·</span> languages</div>
+      <p class="section-aside">i'm not happy about this. this is not me having fun. i have no choice.</p>
+      <ul class="ledger">
+        <li style="--c:#3178c6"><img class="lang-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt=""><span class="name">typescript</span><span class="leader"></span><span class="val" data-target="47.7">0.0%</span></li>
+        <li style="--c:#777BB4"><img class="lang-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt=""><span class="name">php</span><span class="leader"></span><span class="val" data-target="18.6">0.0%</span></li>
+        <li style="--c:#f7df1e"><img class="lang-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt=""><span class="name">javascript</span><span class="leader"></span><span class="val" data-target="10.9">0.0%</span></li>
+        <li style="--c:#5b8cd6"><img class="lang-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" alt=""><span class="name">lua</span><span class="leader"></span><span class="val" data-target="10.3">0.0%</span></li>
+        <li style="--c:#00ADD8"><img class="lang-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" alt=""><span class="name">go</span><span class="leader"></span><span class="val" data-target="7.6">0.0%</span></li>
+        <li style="--c:#89e051"><img class="lang-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt=""><span class="name">shell</span><span class="leader"></span><span class="val" data-target="1.8">0.0%</span></li>
+        <li style="--c:#6b7280"><span class="lang-icon other-dot"></span><span class="name">other</span><span class="leader"></span><span class="val" data-target="3.1">0.0%</span></li>
+      </ul>
+    </section>
+
+    <hr class="rule">
+
+    <section class="block">
+      <div class="section-label"><span>·</span> the low-level shelf</div>
+      <div class="tech">
+        <div class="chip" data-name="C++"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++"></div>
+        <div class="chip" data-name="C"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C"></div>
+        <div class="chip" data-name="Rust"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" alt="Rust"></div>
+        <div class="chip text" data-name="Assembly" style="--bg:#2b2b2b"><span>ASM</span></div>
+        <div class="chip text" data-name="IDA Pro" style="--bg:#e94e1b"><span>IDA</span></div>
+        <div class="chip text" data-name="x64dbg" style="--bg:#1e293b">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#e5e7eb" stroke-width="1.6" stroke-linecap="round">
+            <path d="M8 4l2 2M16 4l-2 2M4 10h3M17 10h3M4 14h3M17 14h3M12 6c-3 0-5 2-5 5v4a5 5 0 0010 0v-4c0-3-2-5-5-5z"/>
+            <path d="M12 10v6" stroke-width="1.2"/>
+          </svg>
+          <span class="chip-label">x64dbg</span>
         </div>
+        <div class="chip text" data-name="Windows Kernel · WDK" style="--bg:#0078d4"><span>ring0</span></div>
+        <div class="chip text dll" data-name="Windows DLL" style="--bg:#111827">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M4 6.5L12 3l8 3.5v11L12 21l-8-3.5v-11z" stroke="#7dd3fc" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M4 6.5L12 10l8-3.5M12 10v11" stroke="#7dd3fc" stroke-width="1.4" stroke-linejoin="round"/>
+          </svg>
+          <span class="chip-label">.dll</span>
+        </div>
+        <div class="chip" data-name="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"></div>
+        <div class="chip" data-name="Linux"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux"></div>
+        <div class="chip" data-name="Git"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"></div>
+        <div class="chip" data-name="VS Code"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code"></div>
       </div>
-    </div>
-  </div>
+    </section>
 
+    <hr class="rule">
+
+    <section class="block">
+      <div class="section-label"><span>·</span> elsewhere</div>
+      <div class="orbs">
+        <a href="https://github.com/lag225" target="_blank" rel="noopener noreferrer" class="orb github" data-label="github · lag225">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.93c.58.11.79-.25.79-.56v-2.03c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.11-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.69 5.4-5.26 5.69.41.35.78 1.05.78 2.12v3.14c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/>
+          </svg>
+        </a>
+        <button type="button" class="orb discord" id="discord-orb" data-label="click to copy · lag_pll" data-copy="lag_pll" data-copied="copied · lag_pll">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.7 12.7 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.893.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.548-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.419 0 1.334-.956 2.42-2.157 2.42zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.419 0 1.334-.946 2.42-2.157 2.42z"/>
+          </svg>
+        </button>
+        <a href="https://steamcommunity.com/profiles/76561198869849188" target="_blank" rel="noopener noreferrer" class="orb steam" data-label="steam · rust hours hidden">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12 0C5.626 0 .428 4.958.02 11.226l6.442 2.664a3.3 3.3 0 0 1 1.898-.579c.024 0 .048.001.072.002l2.865-4.152v-.058a4.297 4.297 0 0 1 8.594 0 4.298 4.298 0 0 1-4.297 4.298h-.099L11.417 15.35v.06a3.31 3.31 0 0 1-6.617.155L1.99 14.35C3.443 20.005 8.44 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zM7.582 18.216l-1.475-.61a2.5 2.5 0 0 0 1.315 1.352 2.51 2.51 0 0 0 3.257-1.343 2.5 2.5 0 0 0 .006-1.918 2.49 2.49 0 0 0-1.339-1.339 2.49 2.49 0 0 0-1.877-.023l1.523.63a1.842 1.842 0 0 1-1.41 3.402zm11.052-6.978a2.865 2.865 0 0 0-2.865-2.865 2.867 2.867 0 0 0-2.864 2.865 2.864 2.864 0 0 0 5.729 0zm-5.02-.005a2.16 2.16 0 0 1 2.157-2.156 2.16 2.16 0 0 1 2.157 2.156 2.16 2.16 0 0 1-2.157 2.157 2.16 2.16 0 0 1-2.156-2.157z"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <footer class="foot">
+      built at 3am · if you're reading this you probably have too much time · <a href="legacy/" class="foot-link">old version</a>
+    </footer>
+
+  </main>
 
   <div id="audio-visualizer">
     <canvas id="visualizer"></canvas>
   </div>
 
-  <iframe 
-    width="560" 
-    height="315" 
-    id="youtubeVideo" 
-    frameborder="0" 
-    allow="autoplay; encrypted-media" 
-    allowfullscreen>
-  </iframe>
+  <iframe width="560" height="315" id="youtubeVideo" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
   <script src="script.js"></script>
 </body>
